@@ -3,6 +3,8 @@
 
 ★ UTFPR | 3/10 Engenharia Eletrônica 
 
+★ GRALHABOTS UTFPR | Eletrônica 
+
 ★  meta: projetos e iniciações científicas e Cultura e Língua Japonesa no MEXT
 
 ★  lang: inglês e japonês

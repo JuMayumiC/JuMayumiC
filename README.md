@@ -23,12 +23,6 @@
 
 # CODE WITH HRT <3
 
-<div>
-  <a href="https://github.com/JuMayumiC/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JuMayumiC&show_icons=true&theme=synthwave&include_all_commits=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuMayumiC&show_icons=true&theme=synthwave&include_all_commits=true"/>
-  
-</div>
 <div style="display: inline_block"><br>
 
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)

@@ -1,7 +1,7 @@
 ## Hajimemashite! Watashi wa Mayumi desu!
 ★ 🦋 Julia Mayumi
 
-★ UTFPR | 3/10 Engenharia Eletrônica 
+★ UTFPR | 4/10 Engenharia Eletrônica 
 
 ★ GRALHABOTS UTFPR | Eletrônica 
 
